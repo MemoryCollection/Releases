@@ -1,12 +1,22 @@
 {
   "current": {
-    "versionName": "5.1.2.5",
-    "versionCode": 5125,
-    "url": "https://gh.6qu.top/https://raw.githubusercontent.com/MemoryCollection/Releases/main/x1/Toolbox_5.1.2.5.apk.enc",
-    "changelog": "enc:v1:5CRaiZN1Mt2JPHGVXd2NZGO+/sgYQlKpERWKmoZuwhJhG8YnK1ZfXy1ucCj9E8rOM79wKwdscWzhA8Ms0WeCQfHLwuibhytFX5lBdRBaCN+X1We+8ebqpipJvjYHCzf2/1FaICW7iVyS4f8JBCnr71+pC/GRMsBREVfJ8NXmXg==",
-    "updateTime": "2026-12-01 15:07:29",
-    "fileName": "Toolbox_5.1.2.5.apk.enc",
-    "size": 10604744
+    "versionName": "5.1.2.6",
+    "versionCode": 5126,
+    "url": "https://gh.6qu.top/https://raw.githubusercontent.com/MemoryCollection/Releases/main/x1/Toolbox_5.1.2.6.apk.enc",
+    "changelog": "enc:v1:JNxFjBCFq1OPLikpUa1g9I3AnaJugwJwZdll15iJ1UVd5H/Ki1LnkeYgVOJITkOZSdTXEZftYPyNET/axDImwXHAnsgHYGOsw9aj+oEe3GKAGGNCRL6KzHHIhrvb4hLneRdtf2H3QyOIWs/NczBRjmHTH805LNZV3Nj979G7msNhplPv208JnOFrl3vk3Wnm3VnFMGgJMYa2rTZ6+SIif+SmTyhgkuBVewB7Tk4FMJaPDFyNCJOhQfqM4p1vBeLH5/H0QKM99KxnG5cngt9oAugQKDp4kyNwDEZZBELO72YdwXYUu0t0527p2ibkTDqgjM7d05sWtGMveTjABvwVxGGGFlgoH7coOR2TbME8SVPH1lb+wvGPkB8nRS1EL22+1TiUPw==",
+    "updateTime": "2026-12-01 17:38:57",
+    "fileName": "Toolbox_5.1.2.6.apk.enc",
+    "size": 10571360
   },
-  "history": []
+  "history": [
+    {
+      "versionName": "5.1.2.5",
+      "versionCode": 5125,
+      "url": "https://gh.6qu.top/https://raw.githubusercontent.com/MemoryCollection/Releases/main/x1/Toolbox_5.1.2.5.apk.enc",
+      "changelog": "enc:v1:5CRaiZN1Mt2JPHGVXd2NZGO+/sgYQlKpERWKmoZuwhJhG8YnK1ZfXy1ucCj9E8rOM79wKwdscWzhA8Ms0WeCQfHLwuibhytFX5lBdRBaCN+X1We+8ebqpipJvjYHCzf2/1FaICW7iVyS4f8JBCnr71+pC/GRMsBREVfJ8NXmXg==",
+      "updateTime": "2026-12-01 15:07:29",
+      "fileName": "Toolbox_5.1.2.5.apk.enc",
+      "size": 10604744
+    }
+  ]
 }
